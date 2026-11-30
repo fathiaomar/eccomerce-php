@@ -567,7 +567,7 @@ if($success_message1 != '') {
                                                     </tr>
                                                     <tr>
                                                         <th><?php echo LANG_VALUE_76; ?></th>
-                                                        <td><?php echo $row['comment']; ?></td>
+                                                        <td><?php echo htmlspecialchars($row['comment'], ENT_QUOTES, 'UTF-8'); ?></td>
                                                     </tr>
                                                     <tr>
                                                         <th><?php echo LANG_VALUE_78; ?></th>
